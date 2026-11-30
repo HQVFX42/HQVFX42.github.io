@@ -312,8 +312,8 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "details": [
       {
-        "ko": "세탁 드럼 회전 + 대시 회피 코어 루프를 기획부터 빌드까지 2일 내 구현",
-        "en": "Designed and built a rotating laundry drum and dash-dodge gameplay loop in two days"
+        "ko": "세탁 드럼 회전 + 대시 회피 코어 루프를 기획부터 빌드까지 구현",
+        "en": "Designed and built a rotating laundry drum and dash-dodge gameplay loop"
       },
       {
         "ko": "3단계 난이도 밸런싱과 튜토리얼, 생존시간 기반 결과 공유 화면까지 단기간 완성",
@@ -350,8 +350,8 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "details": [
       {
-        "ko": "세트 효과 · 인벤토리 · Moss Drive 레벨링을 갖춘 수집형 코어 루프를 1주일 내 구현",
-        "en": "Built a collection loop with set bonuses, inventory, and Moss Drive leveling in one week"
+        "ko": "세트 효과 · 인벤토리 · Moss Drive 레벨링을 갖춘 수집형 코어 루프를 구현",
+        "en": "Built a collection loop with set bonuses, inventory, and Moss Drive leveling"
       },
       {
         "ko": "도감 / 기록 모달, 커스텀 커서 · 볼륨 UI 등 디테일한 인터랙션으로 완성도 확보",
