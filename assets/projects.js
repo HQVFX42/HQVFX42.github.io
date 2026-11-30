@@ -217,8 +217,12 @@ window.PORTFOLIO_PROJECTS = [
         "en": "Implemented a 3,600 px-wide procedural ocean, camera tracking, uneven seabed terrain, and bouncy circular collisions"
       },
       {
-        "ko": "튜토리얼 → 4단계 페이즈 진행 → 게이지/타이머 기반 게임오버까지 이어지는 온보딩·난이도 곡선을 1인 완결형으로 제작",
+        "ko": "튜토리얼 → 4단계 페이즈 진행 → 게이지/타이머 기반 게임오버까지 이어지는 온보딩·난이도 곡선을 제작",
         "en": "Built the full onboarding and difficulty curve, from tutorial through four phases to gauge- and timer-based game over"
+      },
+      {
+        "ko": "사운드 협업을 진행하며 개발 전 과정을 리드",
+        "en": "Collaborated on sound and led the whole development process"
       }
     ],
     "summary": {
@@ -267,8 +271,8 @@ window.PORTFOLIO_PROJECTS = [
         "en": "Designed onboarding with an AppState FSM spanning lobby, three hands-on tutorial stages, and gameplay using the actual physics system"
       },
       {
-        "ko": "무한 절차적 앵커 생성, 난이도 램프, 장애물 기믹, BEST 고도 기록까지 1인 완결형으로 제작",
-        "en": "Built procedural anchor generation, escalating difficulty, obstacles, and best-altitude tracking independently"
+        "ko": "무한 절차적 앵커 생성, 난이도 램프, 장애물 기믹, BEST 고도 기록까지 제작",
+        "en": "Built procedural anchor generation, escalating difficulty, obstacles, and best-altitude tracking"
       }
     ],
     "summary": {
@@ -308,8 +312,8 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "details": [
       {
-        "ko": "세탁 드럼 회전 + 대시 회피 코어 루프를 기획부터 빌드까지 2일 내 단독 구현",
-        "en": "Independently designed and built a rotating laundry drum and dash-dodge gameplay loop in two days"
+        "ko": "세탁 드럼 회전 + 대시 회피 코어 루프를 기획부터 빌드까지 2일 내 구현",
+        "en": "Designed and built a rotating laundry drum and dash-dodge gameplay loop in two days"
       },
       {
         "ko": "3단계 난이도 밸런싱과 튜토리얼, 생존시간 기반 결과 공유 화면까지 단기간 완성",
@@ -346,8 +350,8 @@ window.PORTFOLIO_PROJECTS = [
     ],
     "details": [
       {
-        "ko": "세트 효과 · 인벤토리 · Moss Drive 레벨링을 갖춘 수집형 코어 루프를 1주일 내 단독 구현",
-        "en": "Independently built a collection loop with set bonuses, inventory, and Moss Drive leveling in one week"
+        "ko": "세트 효과 · 인벤토리 · Moss Drive 레벨링을 갖춘 수집형 코어 루프를 1주일 내 구현",
+        "en": "Built a collection loop with set bonuses, inventory, and Moss Drive leveling in one week"
       },
       {
         "ko": "도감 / 기록 모달, 커스텀 커서 · 볼륨 UI 등 디테일한 인터랙션으로 완성도 확보",

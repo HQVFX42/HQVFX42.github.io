@@ -74,7 +74,7 @@
     'p0-3': {title:'White\nParadise',color:'#223332',subtitle:['함께 살아남는 세계. 언리얼로 만든 협동 생존 게임.','A world to survive together. A cooperative Unreal game.'],kind:'UNREAL ENGINE · CO-OP SURVIVAL'}
   };
   function category(project) {
-    return {core:t('실무 · 협업','Professional'),ax:t('개인 제작 · AI 활용','Solo · AI-assisted'),study:t('연구 · 프로토타입','Research · Prototype')}[project.category];
+    return {core:t('실무 · 협업','Professional'),ax:t('개인 프로젝트 · AI 활용','Personal · AI-assisted'),study:t('연구 · 프로토타입','Research · Prototype')}[project.category];
   }
   function externalAttributes(href) { return href.startsWith('https:') ? ' target="_blank" rel="noopener noreferrer"' : ''; }
   function projectImage(p, className = '') {
@@ -133,7 +133,7 @@
     const visible = projects.filter(p => (filter==='all'||p.category===filter) && `${p.name} ${p.tags.join(' ')} ${category(p)}`.toLowerCase().includes(query));
     $('#project-grid').innerHTML = visible.length ? visible.map(p=>card(p)).join('') : `<p class="empty-state">${t('일치하는 프로젝트가 없습니다. 다른 검색어를 입력해 보세요.','No projects found. Try another search.')}</p>`;
     $('#result-count').textContent = t(`${visible.length}개의 프로젝트`,`${visible.length} projects`);
-    $('#filters').innerHTML = [['all','전체','All'],['core','실무 · 협업','Professional'],['ax','개인 제작','Solo projects'],['study','연구 · 프로토타입','Research']].map(([id,ko,en])=>`<button data-filter="${id}" aria-pressed="${filter===id}">${t(ko,en)}</button>`).join('');
+    $('#filters').innerHTML = [['all','전체','All'],['core','실무 · 협업','Professional'],['ax','개인 프로젝트','Personal projects'],['study','연구 · 프로토타입','Research']].map(([id,ko,en])=>`<button data-filter="${id}" aria-pressed="${filter===id}">${t(ko,en)}</button>`).join('');
   }
   function openDetail(id) {
     if (!projects.some(p=>p.id===id)) return;

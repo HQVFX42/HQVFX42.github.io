@@ -23,7 +23,7 @@
     const source=document.getElementById('activity-source');source.replaceChildren();
     source.append(document.createTextNode(t(`공개 GitHub 캘린더 · ${data.days[0].date} — ${data.days.at(-1).date} · ${data.fetchedAt.slice(0,10)} UTC 수집. 기여에는 커밋 외 활동도 포함됩니다. `,`Public GitHub calendar · ${data.days[0].date} — ${data.days.at(-1).date} · Snapshot: ${data.fetchedAt.slice(0,10)} UTC. Contributions include more than commits. `)));
     const link=document.createElement('a');link.href=data.source;link.target='_blank';link.rel='noopener noreferrer';link.textContent=t('원본 보기 ↗','View source ↗');source.append(link);
-    const groups=[['core','실무 · 협업','Professional'],['ax','개인 제작 · AI 활용','Solo · AI-assisted'],['study','연구 · 프로토타입','Research · prototypes']];
+    const groups=[['core','실무 · 협업','Professional'],['ax','개인 프로젝트 · AI 활용','Personal · AI-assisted'],['study','연구 · 프로토타입','Research · prototypes']];
     document.getElementById('project-breakdown').innerHTML=groups.map(([id,ko,en])=>{const count=projects.filter(p=>p.category===id).length;return `<div class="breakdown-row"><div><span>${t(ko,en)}</span><strong>${count}</strong></div><div class="breakdown-track"><span style="width:${count/projects.length*100}%"></span></div></div>`;}).join('');
     const gameList=document.getElementById('dashboard-games');gameList.replaceChildren();
     games.forEach(game=>{const a=document.createElement('a');a.href=game.links.find(l=>l.href.includes('itch.io')).href;a.target='_blank';a.rel='noopener noreferrer';a.textContent=game.name+' ↗';gameList.append(a);});
