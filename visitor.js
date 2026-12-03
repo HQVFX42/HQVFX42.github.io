@@ -277,6 +277,7 @@
       title: session.title,
       device: device,
       browser: browser,
+      screen: screen.width + "x" + screen.height,
       visitCount: session.visitCount || 1,
       totalSec: totalSec,
       pages: session.pages,
