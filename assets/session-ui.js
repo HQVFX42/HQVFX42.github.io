@@ -1,5 +1,9 @@
 (() => {
   if (window.self !== window.top) return;
+  // 공개 주소에서는 .html 을 숨김: /index.html → /, /resume.html → /resume
+  if (location.protocol !== 'file:' && /\.html$/.test(location.pathname)) {
+    history.replaceState(history.state, '', location.pathname.replace(/(index)?\.html$/, '') + location.search + location.hash);
+  }
   const toast = document.createElement('aside');
   toast.className = 'session-toast';
   toast.hidden = true;

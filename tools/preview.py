@@ -52,6 +52,13 @@ def serve(port, state_file):
             self.end_headers()
             self.wfile.write(body)
 
+        def translate_path(self, path):
+            # GitHub Pages처럼 /resume → /resume.html 로 열기
+            local = super().translate_path(path)
+            if not os.path.exists(local) and os.path.isfile(local + '.html'):
+                return local + '.html'
+            return local
+
         def do_GET(self):
             if self.path == '/__preview/status':
                 self.reply({'checkout': IDENTITY, 'pid': os.getpid()})

@@ -164,7 +164,7 @@
     const link=p.links.find(l=>l.href.endsWith('.html'));
     const permalink=$('#document-permalink');permalink.hidden=!link;
     if(link) {
-      permalink.href=link.href;
+      permalink.href=link.href.replace(/\.html$/,'');
       permalink.textContent=t('문서 단독으로 열기 ↗','Open document separately ↗');
       const frame=document.createElement('iframe');
       frame.className='reader-frame';frame.title=`${p.name} — ${t('아키텍처 문서','Architecture (Korean)')}`;
@@ -217,7 +217,7 @@
     $('#language').setAttribute('aria-label',t('Switch to English','한국어로 전환'));
     $('#search').placeholder=t('프로젝트 검색','Search projects');
     updateSoundButton();
-    document.querySelectorAll('a[href^="resume.html"]').forEach(a=>a.href=`resume.html?lang=${lang}`);
+    document.querySelectorAll('a[href^="resume"]').forEach(a=>a.href=`resume?lang=${lang}`);
     renderNavigation();renderStrip();renderFeatured();renderGrid();renderNotes();renderExperience();renderLibraryToggle();
     window.portfolioDashboard.render(lang);
   }
