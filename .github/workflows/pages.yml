@@ -18,19 +18,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Fetch the built site
+      - name: Fetch private source
         uses: actions/checkout@v6
         with:
           repository: HQVFX42/portfolio-source
-          ref: site
+          ref: main
           ssh-key: ${{ secrets.SOURCE_DEPLOY_KEY }}
           persist-credentials: false
-          path: site
-      - name: Check the site
-        run: test -s site/index.html
+          path: source
+      - name: Assemble site
+        run: python3 source/tools/build_site.py --output "$RUNNER_TEMP/site"
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: site
+          path: ${{ runner.temp }}/site
 
   deploy:
     needs: build
